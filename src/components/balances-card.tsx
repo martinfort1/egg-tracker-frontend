@@ -408,15 +408,27 @@ export function BalancesCard({ compact = false }: { compact?: boolean }) {
                             </Button>
 
                             {compact && (
-                                <Link href="/balances">
-                                    <Button
-                                        size="sm"
-                                        className="h-9 px-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
-                                    >
-                                        <span>Ver Balance Completo</span>
-                                        <ArrowUpRight className="w-3.5 h-3.5" />
-                                    </Button>
-                                </Link>
+                                <>
+                                    <Link href="/balances#costo-huevo">
+                                        <Button
+                                            variant="outline"
+                                            size="sm"
+                                            className="h-9 px-3 rounded-xl border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-bold flex items-center gap-1.5 cursor-pointer shadow-2xs"
+                                        >
+                                            <Egg className="w-3.5 h-3.5 text-amber-600" />
+                                            <span>Costo por Huevo</span>
+                                        </Button>
+                                    </Link>
+                                    <Link href="/balances">
+                                        <Button
+                                            size="sm"
+                                            className="h-9 px-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
+                                        >
+                                            <span>Ver Balance Completo</span>
+                                            <ArrowUpRight className="w-3.5 h-3.5" />
+                                        </Button>
+                                    </Link>
+                                </>
                             )}
                         </div>
                     </div>
