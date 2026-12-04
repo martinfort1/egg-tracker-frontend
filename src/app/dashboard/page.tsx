@@ -13,6 +13,7 @@ import { formatCurrency, isOrderVisible } from "@/lib/utils";
 import { MetricCardValue } from "@/components/metric-card-value";
 import { useFeedBags } from "@/hooks/useFeedBags";
 import OrderRow from "@/components/order-row";
+import { BalancesCard } from "@/components/balances-card";
 import { Button } from "@/components/ui/button";
 import { api } from "@/lib/api";
 import {
@@ -167,6 +168,9 @@ export default function DashboardPage() {
                     </div>
                 )}
             </div>
+
+            {/* Tarjeta de Balances (Ingresos, Gastos, Rentabilidad por Semana / Mes / Fechas) */}
+            <BalancesCard compact={true} />
 
             <TimeFilter period={period} setPeriod={setPeriod} />
 

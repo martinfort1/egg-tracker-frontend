@@ -19,12 +19,14 @@ import {
     ClipboardList,
     LogOut,
     ShoppingCart,
+    Scale,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { logout } from "@/lib/auth";
 
 const navItems = [
     { href: "/dashboard", label: "Dashboard", icon: Home },
+    { href: "/balances", label: "Balances", icon: Scale },
     { href: "/buyers", label: "Buyers", icon: Users },
     { href: "/orders", label: "Orders", icon: ClipboardList },
     { href: "/sales", label: "Sales", icon: BarChart3 },
